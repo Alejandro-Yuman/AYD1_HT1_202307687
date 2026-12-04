@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 Datos = { 
     "nombre":"Rene Alejandro Yuman Barco",
-    "cancion_favorita":"Bronco - Que te han visto llorar"
+    "album_favorito":"This old dog - Mac DeMarco"
 }
 
 @app.route("/", methods=["GET"])
